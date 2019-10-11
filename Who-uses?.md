@@ -1,0 +1,3 @@
+- [Language-Agnostic SEntence Representations](https://github.com/facebookresearch/LASER) by [facebookresearch](https://github.com/facebookresearch)
+- [All-in-one AI container for rapid prototyping](https://hub.docker.com/r/nvaitc/ai-lab) by [NVIDIA AI Technology Center](https://github.com/NVAITC/ai-lab)
+- [Django 2 Web Development Cookbook - Third Edition](https://github.com/PacktPublishing/Django-2-Web-Development-Cookbook-Third-Edition) by [Packt Publishing](https://github.com/PacktPublishing)
