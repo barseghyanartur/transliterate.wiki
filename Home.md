@@ -1,6 +1,5 @@
 Documentation
 ================
-- PythonHosted http://pythonhosted.org/transliterate/
 - Read the Docs http://transliterate.readthedocs.org/en/latest/
 
 TODOs/Roadmap
